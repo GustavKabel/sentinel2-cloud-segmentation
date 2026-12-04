@@ -1,0 +1,17 @@
+# Large model weights & datasets (hosted on Google Drive)
+*.pth
+*.pt
+*.tar
+*.tar.gz
+*.zip
+*.nc
+
+# Python / Jupyter artifacts
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
++
++# IDE
++.idea/

@@ -1,0 +1,11 @@
+torch
+torchvision
+segmentation-models-pytorch
+torchmetrics
+torchinfo
+xarray
+h5netcdf
+numpy
+pandas
+matplotlib
+Pillow
