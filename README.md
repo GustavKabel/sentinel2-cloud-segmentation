@@ -17,3 +17,9 @@ All notebooks retain most of their saved execution outputs (training logs, learn
 | `notebooks/03_E2_spectral_band_ablation.ipynb` | E2 | Evaluates 3-, 4-, 5-, and 6-band spectral subsets (`RGB`, `RGB+NIR`, `+Cirrus`, `+SWIR`) against all 13 bands across three seeds. | Sections 3.4, 4.3, Table 3 |
 | `notebooks/04_E3_lr_scheduling.ipynb` | E3 | Screens peak learning rates and trains the 4-band `RGB+NIR` model with 1-epoch linear warmup and cosine annealing across three seeds. | Sections 3.4, 4.4 |
 | `notebooks/05_diagnostics_and_test_evaluation.ipynb` | Eval | Audits parent-scene split overlap, inspects `encoder.conv1` per-band L2 norms and weight shifts, and runs final evaluation on the test set. | Sections 3.1, 4.3, 4.4, Table 4 |
+
+## Dataset
+
+The pre-split Sentinel-2 KappaZeta archive (`dataset_splits.tar`, containing `train/`, `val/`, and `test/` `.nc` tiles) is hosted on Google Drive.
+
+- **Dataset Folder:** [Google Drive Folder (`dataset_splits.tar`)](https://drive.google.com/drive/folders/14cebeEeN25blIhbITt8qxj2J9Hsqfyf-?usp=sharing)
